@@ -1,0 +1,24 @@
+# Go binaries
+/habitflow
+/dist/
+bin/
+
+# Go build cache & modules
+/pkg/
+*.exe
+
+# Local data store (JSON or SQLite)
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor/OS files
+.vscode/
+.DS_Store
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
